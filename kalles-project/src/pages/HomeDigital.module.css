@@ -1,0 +1,676 @@
+/* આખા પેજ માટે બેઝિક સેટિંગ્સ */
+.hd_main_wrapper {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* 1. Blue Deal Bar (ટોપ મોસ્ટ પટ્ટી) */
+.hd_top_bar {
+    background-color: #0066cc;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 13px;
+    font-weight: 500;
+    position: relative;
+    letter-spacing: 0.5px;
+}
+
+/* 2. Secondary Header (ફોન નંબર અને કરન્સી) */
+.hd_header_info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 50px;
+    font-size: 12px;
+    color: #888;
+    border-bottom: 1px solid #eee;
+}
+
+.hd_header_center {
+    color: #222;
+}
+
+.hd_header_center span {
+    color: #f44336; /* Red Color for 50% discount */
+    font-weight: bold;
+}
+
+/* 3. Main Navbar */
+.hd_navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+}
+
+.hd_logo {
+    font-size: 32px;
+    font-weight: 800;
+    color: #222;
+    letter-spacing: -1px;
+    cursor: pointer;
+}
+
+.hd_menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.hd_menu li {
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+    cursor: pointer;
+    text-transform: uppercase;
+    position: relative;
+    transition: 0.3s;
+}
+
+.hd_menu li:hover {
+    color: #0066cc;
+}
+
+/* Menu Badges (New & Sale) */
+.hd_badge_new, .hd_badge_sale {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 9px;
+    padding: 2px 6px;
+    color: white;
+    border-radius: 3px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.hd_badge_new { background-color: #00bcd4; }
+.hd_badge_sale { background-color: #ff9800; }
+
+.hd_navIcons {
+    display: flex;
+    gap: 22px;
+    font-size: 20px;
+    color: #222;
+    align-items: center;
+}
+
+/* 4. Hero Section Layout */
+.hd_hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 100px;
+    height: 75vh;
+    background-color: #f6f8fa; /* Light Digital Gray */
+    overflow: hidden;
+}
+
+.hd_hero_content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hd_hero_sub {
+    font-size: 14px;
+    font-weight: 700;
+    color: #888;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+.hd_hero_title {
+    font-size: 72px;
+    font-weight: 800;
+    color: #222;
+    line-height: 1.1;
+    margin: 0 0 20px 0;
+}
+
+.hd_explore_btn {
+    background-color: #111;
+    color: white;
+    border: none;
+    padding: 16px 45px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 40px; /* Rounded pill shape */
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 10px;
+}
+
+.hd_explore_btn:hover {
+    background-color: #0066cc;
+    transform: translateY(-3px);
+}
+
+.hd_hero_image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.hd_hero_image img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* 5. Demos Mega Menu Overlay */
+.hd_demoOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.98);
+    z-index: 9999;
+    overflow-y: auto;
+    padding: 80px 40px;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.hd_closeBtn {
+    position: fixed;
+    top: 25px;
+    right: 50px;
+    font-size: 35px;
+    cursor: pointer;
+    color: #333;
+    transition: 0.3s;
+}
+
+.hd_closeBtn:hover { color: #f44336; }
+
+.hd_demoGrid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 35px;
+    max-width: 1400px;
+    margin: 40px auto;
+}
+
+.hd_demoItem {
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.hd_demoImgWrapper {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+}
+
+.hd_demoItem:hover .hd_demoImgWrapper {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.hd_demoImg {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.hd_demoName {
+    font-size: 15px;
+    font-weight: 700;
+    color: #333;
+}
+
+/* 6. Floating Demo Side Button */
+.hd_floatingBtn {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    color: #222;
+    padding: 12px 18px;
+    box-shadow: -4px 0 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+    z-index: 500;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 8px 0 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.hd_floatingBtn:hover {
+    background: #0066cc;
+    color: #fff;
+    padding-right: 25px;
+}
+
+.hd_featureSection {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 60px 40px;
+  background: #f5f5f5;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.hd_featureBox {
+  max-width: 300px;
+}
+
+.hd_icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.hd_featureBox h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hd_featureBox p {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.5;
+}
+
+.hd_bannerSection {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding: 60px;
+  background: #f6f6f6;
+}
+
+.hd_bannerCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eee;
+  padding: 30px;
+  min-height: 220px;
+}
+
+.hd_text h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hd_text p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.hd_text button {
+  padding: 8px 20px;
+  border: 1px solid #000;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hd_bannerCard img {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+}
+
+.hd_bestSection {
+  padding: 60px;
+  background: #fff;
+}
+
+.hd_bestTitle {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.hd_productGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.hd_productCard {
+  background: #f6f6f6;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  transition: 0.3s;
+}
+
+.hd_productCard:hover {
+  transform: translateY(-5px);
+}
+
+.hd_productCard img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.hd_productCard h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hd_price {
+  font-size: 14px;
+}
+
+.hd_old {
+  text-decoration: line-through;
+  color: #999;
+  margin-right: 8px;
+}
+
+.hd_new {
+  color: red;
+  font-weight: 600;
+}
+
+.hd_discount {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff4d00;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 50px;
+}
+
+.hd_threeBanner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 60px;
+  background: #fff;
+}
+
+.hd_bannerBox {
+  position: relative;
+  overflow: hidden;
+  background: #f6f6f6;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hd_bannerBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hd_bannerText {
+  position: absolute;
+  text-align: center;
+}
+
+.hd_bannerText p {
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.hd_bannerText h2 {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.hd_bannerText button {
+  padding: 8px 20px;
+  border: 1px solid #000;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hd_bannerText button:hover {
+  background: #000;
+  color: #fff;
+}
+
+.hd_featuredSection {
+  padding: 60px;
+  background: #fff;
+}
+
+.hd_title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.hd_tabs {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.hd_tabs span {
+  margin: 0 15px;
+  cursor: pointer;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+.hd_activeTab {
+  border: 1px dashed #000;
+}
+
+.hd_grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.hd_card {
+  text-align: center;
+  position: relative;
+}
+
+.hd_imgWrap {
+  position: relative;
+  background: #f6f6f6;
+  padding: 20px;
+}
+
+.hd_imgWrap img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+/* Hover Buttons */
+.hd_hoverBtns {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hd_imgWrap:hover .hd_hoverBtns {
+  display: flex;
+}
+
+.hd_quick {
+  background: #fff;
+  border: none;
+  padding: 8px 15px;
+}
+
+.hd_cart {
+  background: #0066ff;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+}
+
+/* Price */
+.hd_old {
+  text-decoration: line-through;
+  margin-right: 8px;
+  color: #888;
+}
+
+.hd_price {
+  color: red;
+  font-weight: bold;
+}
+
+.hd_discount {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: orange;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 50px;
+}   
+
+.hd_blogSection {
+  padding: 60px;
+  background: #fff;
+}
+
+.hd_blogTitle {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.hd_blogGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.hd_blogCard {
+  text-align: left;
+}
+
+.hd_blogImgBox {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.hd_blogImgBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.hd_blogImgBox img:hover {
+  transform: scale(1.05);
+}
+
+.hd_blogCard h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hd_blogMeta {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.hd_blogDesc {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.6;
+}
+
+.hd_footer {
+  background: #f5f5f5;
+  padding: 60px 40px 20px;
+}
+
+.hd_footerGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+}
+
+.hd_footer h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hd_footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.hd_footer ul li {
+  margin-bottom: 10px;
+  color: #666;
+  cursor: pointer;
+}
+
+.hd_phone {
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.hd_payment img {
+  width: 80px;
+  margin-right: 10px;
+}
+
+.hd_footerBottom {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.hd_footerLinks span {
+  margin-left: 15px;
+  cursor: pointer;
+}
